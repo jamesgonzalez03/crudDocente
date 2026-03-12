@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>CRUD Personas</title>
+
+<link rel="stylesheet" href="crudDocente.css">
+
+</head>
+
+<body>
+
+<h1>Registro de Personas</h1>
+
+<form id="formPersona">
+
+<label>Tipo de Persona</label>
+<select id="tipoPersona">
+<option value="Estudiante">Estudiante</option>
+<option value="Docente">Docente</option>
+<option value="Administrativo">Administrativo</option>
+</select>
+
+<label>Tipo Documento</label>
+<select id="tipoDoc">
+<option value="CC">CC</option>
+<option value="CE">CE</option>
+<option value="TI">TI</option>
+<option value="NIUP">NIUP</option>
+</select>
+
+<label>Nombre</label>
+<input type="text" id="nombre" required>
+
+<label>Apellido</label>
+<input type="text" id="apellido" required>
+
+<label>Fecha de nacimiento</label>
+<input type="date" id="fecha">
+
+<label>Nivel de estudios</label>
+<select id="nivel">
+<option value="Pregrado">Pregrado</option>
+<option value="Maestria">Maestría</option>
+<option value="Doctorado">Doctorado</option>
+</select>
+
+<label>Área</label>
+<select id="area">
+<option value="Matematicas">Matemáticas</option>
+<option value="Ciencias">Ciencias</option>
+<option value="Sistemas">Sistemas</option>
+</select>
+
+<button type="submit">Guardar</button>
+
+</form>
+
+<h2>Lista Registrada</h2>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Tipo</th>
+<th>Documento</th>
+<th>Nombre</th>
+<th>Apellido</th>
+<th>Fecha</th>
+<th>Nivel</th>
+<th>Área</th>
+<th>Acciones</th>
+</tr>
+
+</thead>
+
+<tbody id="tablaPersonas"></tbody>
+
+</table>
+
+<script src="crudDocente.js"></script>
+
+</body>
+</html>
